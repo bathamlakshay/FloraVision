@@ -1,66 +1,60 @@
-import { Play } from 'lucide-react'
-import agloma from '../assets/agloma.png'
+import { Play } from "lucide-react";
+import agloma from "../assets/agloma.png";
 
 function HeroBanner() {
-    return (
-        <div className="relative flex justify-between px-8 pt-30">
-
-        <div className="flex-col gap-5 max-w-lg z-10 ">
-            <h1 className="text-white text-6xl font-bold mb-2">Earth’s Exhale</h1>
-            <p className="text-white">"Earth Exhale" symbolizes the purity and vitality of the Earth's natural environment and its essential role in sustaining life.</p>
-        
+  return (
+    <div className="relative flex justify-between px-8 pt-30">
+      <div className="flex-col gap-5 max-w-lg z-10 ">
+        <h1 className="text-white text-6xl font-bold mb-2">Earth’s Exhale</h1>
+        <p className="text-white">
+          "Earth Exhale" symbolizes the purity and vitality of the Earth's
+          natural environment and its essential role in sustaining life.
+        </p>
 
         <div className="flex items-center gap-5 mt-3">
+          <button className="text-white border-2 border-white px-8 py-3 rounded-full  text-sm">
+            Buy Now
+          </button>
 
-            <button className="text-white border-2 border-white px-8 py-3 rounded-full  text-sm">Buy Now</button>
-
-
-            <button  className="text-white flex gap-2 items-center ">
-                <div className='mt-1 border border-white px-4 py-4 rounded-2xl'>
-                    <Play size={18} />
-                </div>
-                <span>Live Demo...</span>
-            </button>
-        </div>
- 
-       <div className='bg-white/5  backdrop-blur-md rounded-md p-6 flex flex-col gap-2 w-80  mt-10 text-white'>
-       <div className='flex gap-2'>
-        <span>lak</span>
-        <div className='flex flex-col'>
-            <p>Ronnie Hamill</p>
-            {/*  */}
-        </div>
-        </div>
-        <div className='text-sm text-white'>
-            <p>I can't express how thrilled I am with my new natural plants! They bring such a fresh and vibrant energy to my home.</p>
-        </div>
-       
-
-       </div>
-
-        
+          <button className="text-white flex gap-2 items-center ">
+            <div className="mt-1 border border-white px-4 py-4 rounded-2xl">
+              <Play size={18} />
+            </div>
+            <span>Live Demo...</span>
+          </button>
         </div>
 
-
-        
-
-      
-
-        <div className=' bg-white/5  rounded-2xl flex flex-col gap-3 w-70 p-6 pt-0 z-10 backdrop-blur-md'>
-          <div >
-            <img src={agloma} alt="plant" />
+        <div className="bg-white/5  backdrop-blur-md rounded-md p-6 flex flex-col gap-2 w-80  mt-10 text-white">
+          <div className="flex gap-2">
+            <span>lak</span>
+            <div className="flex flex-col">
+              <p>Ronnie Hamill</p>
+              {/*  */}
+            </div>
           </div>
-          <div>
-            <p className='text-xs text-white'>indoor plant</p>
-            <h1 className='text-white font-normal text-2xl'>aglomea plant</h1>
-            <button className='text-white border-2 border-white px-4 py-2 rounded-2xl  text-sm mt-2'>Buy Now</button>
+          <div className="text-sm text-white">
+            <p>
+              I can't express how thrilled I am with my new natural plants! They
+              bring such a fresh and vibrant energy to my home.
+            </p>
           </div>
         </div>
+      </div>
 
-
-
+      <div className=" bg-white/5  rounded-2xl flex flex-col gap-3 w-70 p-6 pt-0 z-10 backdrop-blur-md">
+        <div>
+          <img src={agloma} alt="plant" />
         </div>
-    )
+        <div>
+          <p className="text-xs text-white">indoor plant</p>
+          <h1 className="text-white font-normal text-2xl">aglomea plant</h1>
+          <button className="text-white border-2 border-white px-4 py-2 rounded-2xl  text-sm mt-2">
+            Buy Now
+          </button>
+        </div>
+      </div>
+    </div>
+  );
 }
 
-export default HeroBanner
+export default HeroBanner;
