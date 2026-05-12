@@ -4,9 +4,9 @@ import Image from "../assets/Image.png"
 
 function HeroBanner() {
   return (
-    <div className="relative flex justify-between px-8 pt-30">
-      <div className="flex-col gap-5 max-w-lg z-10 ">
-        <h1 className="text-white text-6xl font-bold mb-2">Earth’s Exhale</h1>
+    <div className="relative flex flex-col lg:flex-row justify-between px-6 md:px-10 pt-30 gap-20">
+      <div className="flex-col gap-5 w-full max-w-lg z-10 ">
+        <h1 className="text-white text-4xl md:text-5xl lg:text-6xl font-bold mb-2">Earth’s Exhale</h1>
         <p className="text-white">
           "Earth Exhale" symbolizes the purity and vitality of the Earth's
           natural environment and its essential role in sustaining life.
@@ -21,7 +21,7 @@ function HeroBanner() {
             <div className="mt-1 border border-white px-4 py-4 rounded-2xl">
               <Play size={18} />
             </div>
-            <span>Live Demo...</span>
+            <span style={{fontFamily: "Indie Flower",fontSize: "24px"}}>Live Demo...</span>
           </button>
         </div>
 
@@ -38,19 +38,33 @@ function HeroBanner() {
           <div className="text-sm text-white">
             <p className="text-xs">
               I can't express how thrilled I am with my new natural plants! They
-              bring such a fresh and vibrant energy to my home.
+              bring such a fresh and vibrant energy to my live.
             </p>
           </div>
         </div>
       </div>
 
-      <div className=" bg-white/5  rounded-2xl flex flex-col gap-3 w-70 p-6 pt-0 z-10 backdrop-blur-md">
-        <div>
-          <img src={agloma} alt="plant" />
+      <div className="border-2 border-white/10 p-8 flex flex-col gap-8
+      rounded-[40px]"
+      style={{
+        background: 'rgba(102,102,102,0.3)',
+        backdropFilter: 'blur(5px)',
+        width: '300px',
+        height: '340px'
+        
+      }}>
+        <div className="flex justify-center">
+          <img src={agloma} alt="plant" 
+          style={{
+           width: '220px',
+           height: '220px',
+           marginTop: '-90px',
+           objectFit: 'contain'
+          }}/>
         </div>
-        <div>
+        <div className="">
           <p className="text-xs text-white">indoor plant</p>
-          <h1 className="text-white font-normal text-2xl">aglomea plant</h1>
+          <h1 className="text-white font-normal text-3xl ">aglomea plant</h1>
           <button className="text-white border-2 border-white px-4 py-2 rounded-2xl  text-sm mt-2">
             Buy Now
           </button>

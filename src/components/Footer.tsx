@@ -2,7 +2,7 @@ import plant from '../assets/plant.png'
 
 function Footer () {
     return(
-     <div className="px-10 py-18">
+     <div className="px-10 ">
       <p className="text-white text-center mb-20 text-4xl" >...</p> 
 
       <div className="grid grid-cols-3 gap-25">

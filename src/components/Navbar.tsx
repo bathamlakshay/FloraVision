@@ -11,11 +11,14 @@ function Navbar() {
         <span className='text-white font-bold text-lg'>FloraVision</span>
      </div>
 
-     <ul className='flex items-center gap-8 text-white '>
-        <li className='cursor-pointer hover:text-white transition'>Home</li>
-        <li className='cursor-pointer hover:text-white transition'>Plants type</li>
-        <li className='cursor-pointer hover:text-white transition'>More</li>
-        <li className='cursor-pointer hover:text-white transition'>Contact</li>
+     <ul className='flex items-center gap-8 text-white'>
+        <li className='cursor-pointer hover:text-white transition' style={{ fontFamily: 'Indie Flower',fontSize: "24px"}}>Home</li>
+        <li className='cursor-pointer hover:text-white transition'
+        style={{ fontFamily: 'Indie Flower',fontSize: "24px"}}>Plants type</li>
+        <li className='cursor-pointer hover:text-white transition'
+        style={{ fontFamily: 'Indie Flower', fontSize: "24px"}}>More</li>
+        <li className='cursor-pointer hover:text-white transition'
+        style={{ fontFamily: 'Indie Flower',fontSize: "24px"}}>Contact</li>
      </ul>
 
      <div className='flex items-center gap-8'>
