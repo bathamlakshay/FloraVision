@@ -7,7 +7,8 @@ function OurBest() {
             <p className="text-white text-4xl text-center font-semibold mb-15">Our Best o2</p>
 
 
-      <div className="items-center gap-10">
+      <div className='justify-center border-2 border-white rounded-full bg-white/5  backdrop-blur-1xl px-14 py-20'>
+         <div className="items-center gap-10">
          <div className="flex gap-20 justify-center">
          <div className='w-[400px] h-[300px]'>
             <img src={agloma} alt="plant" />
@@ -19,6 +20,7 @@ function OurBest() {
          </div>
          </div>
 
+      </div>
       </div>
 
         </div>

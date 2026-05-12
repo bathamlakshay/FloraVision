@@ -1,5 +1,6 @@
 import { Play } from "lucide-react";
 import agloma from "../assets/agloma.png";
+import Image from "../assets/Image.png"
 
 function HeroBanner() {
   return (
@@ -24,16 +25,18 @@ function HeroBanner() {
           </button>
         </div>
 
-        <div className="bg-white/5  backdrop-blur-md rounded-md p-6 flex flex-col gap-2 w-80  mt-10 text-white">
-          <div className="flex gap-2">
-            <span>lak</span>
-            <div className="flex flex-col">
+        <div className="bg-white/5  backdrop-blur-2xl rounded-2xl p-6 flex flex-col gap-2 w-72  border border-white mt-10 text-white">
+          <div className="flex gap-4">
+            <span className="w-8 h-8 block rounded-full overflow-hidden">
+              <img src={Image} alt="image" />
+            </span>
+            <div className="flex flex-col text-xs">
               <p>Ronnie Hamill</p>
               {/*  */}
             </div>
           </div>
           <div className="text-sm text-white">
-            <p>
+            <p className="text-xs">
               I can't express how thrilled I am with my new natural plants! They
               bring such a fresh and vibrant energy to my home.
             </p>

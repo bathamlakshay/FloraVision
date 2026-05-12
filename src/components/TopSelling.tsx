@@ -14,23 +14,23 @@ function TopSelling() {
       </h1>
 
       <div className="grid grid-cols-3 gap-6">
-      <div>
+      <div className='border-2 border-white rounded-2xl px-10'>
         <div>
             <img src={agloma} alt="aglaonema" />
         </div>
         <div className='flex flex-col text-white'>
-            <p>Aglaonema plant</p>
+            <p className='text-2xl'>Aglaonema plant</p>
             <p>The Aglaonema plant, commonly known as Chinese Evergreen known for its attractive foliage and ease of care</p>
             <div className='flex justify-between'>
-                <p>Rs. 300/-</p>
+                <p className='text-2xl'>Rs. 300/-</p>
                 <span>
-                <ShoppingBasket size={22}/>
+                <ShoppingBasket size={25} className='mt-1'/>
                 </span>
             </div>
         </div>
       </div>
 
-      <div>
+      <div className='border-2 border-white rounded-2xl px-10'>
         <div>
             <img src={plantai} alt="aglaonema" />
         </div>
@@ -46,7 +46,7 @@ function TopSelling() {
         </div>
       </div>
 
-      <div>
+      <div className='border-2 border-white rounded-2xl px-10'>
         <div>
             <img src={cactus} alt="aglaonema" />
         </div>
@@ -62,7 +62,7 @@ function TopSelling() {
         </div>
       </div>
 
-      <div>
+      <div className='border-2 border-white rounded-2xl px-10'>
         <div>
             <img src={swisscheese} alt="aglaonema" />
         </div>
@@ -78,7 +78,7 @@ function TopSelling() {
         </div>
       </div>
 
-      <div>
+      <div className='border-2 border-white rounded-2xl px-10'>
         <div>
             <img src={Sansevieriaplant} alt="aglaonema" />
         </div>
@@ -94,7 +94,7 @@ function TopSelling() {
         </div>
       </div>
 
-      <div>
+      <div className='border-2 border-white rounded-2xl px-10'>
         <div>
             <img src={Agaveplant} alt="aglaonema" />
         </div>
