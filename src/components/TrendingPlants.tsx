@@ -4,35 +4,39 @@ import { ShoppingBasket } from "lucide-react";
 
 function TrendingPlants() {
   return (
-    <div className="px-40 py-20">
-      <h2 className="text-white text-2xl font-semibold text-center mb-8">
+    <div className="px-4 md:px-10 lg:px-20 py-20">
+      <h2 className="text-white text-3xl md:text-4xl font-semibold text-center mb-15">
         Our Trendy plants
       </h2>
 
-      <div className="flex flex-col gap-18 ">
-        <div className="relative rounded-[151px] border-2 border-white/10 p-6 flex items-center gap-6 cursor-pointer mx-auto"
-        style={{
-          background: 'rgba(102,102,102,0.3)',
-          backdropFilter: 'blur(5px)',
-          width: '80%',
-          maxWidth: '1619px',
-          height: '300px'
-        }}>
+      <div className="flex flex-col gap-20 ">
+        <div
+          className="relative mx-auto flex items-center gap-6 cursor-pointerw-[80%] max-w-[1619px] h-[300px]
+          rounded-[40px] lg:rounded-[151px] border-2 border-white/10 p-6overflow-hidden"
+          style={{
+            background: "rgba(102,102,102,0.3)",
+            backdropFilter: "blur(5px)",
+            width: "80%",
+            maxWidth: "1619px",
+            height: "300px",
+          }}
+        >
           <div className="mb-25">
-            <img src={desk} alt="for your desk" 
-            style={{
-              width: '400px',
-              height: '350px'
-            }}/>
+            <img
+              src={desk}
+              alt="for your desk"
+              style={{
+                width: "100%",
+                maxWidth: "400px",
+                height: "auto",
+              }}
+            />
           </div>
-          <div className="flex flex-col justify-center">
-            <h2 className="text-white font-semibold text-2xl">
+          <div className="w-full lg:w-1/2 text-center lg:text-left text-white ">
+            <h2 className="text-lg sm:text-xl font-bold mb-4">
               For Your Desks Decorations
             </h2>
-            <p className="text-white text-xs mt-5"
-            style={{
-              width: "70%"
-            }}>
+            <p className="text-white text-xs mt-5">
               I recently added a beautiful desk decoration plant to my
               workspace, and it has made such a positive difference!
             </p>
@@ -50,14 +54,17 @@ function TrendingPlants() {
 
         {/* 2nd */}
 
-        <div className="relative rounded-[151px] border-2 border-white/10 p-20 flex items-center gap-6 cursor-pointer mx-auto"
-        style={{
-          background: 'rgba(102,102,102,0.3)',
-          backdropFilter: 'blur(5px)',
-          width: '80%',
-          maxWidth: '1500px',
-          height: '300px'
-        }}>
+        <div
+          className="relative mx-auto flex items-center gap-6 cursor-pointerw-[80%] max-w-[1619px] h-[300px]
+          rounded-[40px] lg:rounded-[151px] border-2 border-white/10 p-10 "
+          style={{
+            background: "rgba(102,102,102,0.3)",
+            backdropFilter: "blur(5px)",
+            width: "80%",
+            maxWidth: "1500px",
+            height: "300px",
+          }}
+        >
           <div className="flex flex-col  ">
             <h2 className="text-white font-semibold text-2xl">
               For Your Desks Decorations
@@ -77,13 +84,16 @@ function TrendingPlants() {
             </div>
           </div>
 
-          <div className="mb-25" >
-            <img src={cactus} alt="for your desk " 
-            style={{
-              width: '600px',
-              height: '350px'
-              
-            }}/>
+          <div className="mb-25">
+            <img
+              src={cactus}
+              alt="for your desk "
+              style={{
+                width: "100%",
+                maxWidth: "400px",
+                height: "auto",
+              }}
+            />
           </div>
         </div>
       </div>

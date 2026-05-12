@@ -11,7 +11,7 @@ function Navbar() {
         <span className='text-white font-bold text-lg'>FloraVision</span>
      </div>
 
-     <ul className='flex items-center gap-8 text-white'>
+     <ul className='hidden md:flex items-center gap-6 lg:gap-8 text-white'>
         <li className='cursor-pointer hover:text-white transition' style={{ fontFamily: 'Indie Flower',fontSize: "24px"}}>Home</li>
         <li className='cursor-pointer hover:text-white transition'
         style={{ fontFamily: 'Indie Flower',fontSize: "24px"}}>Plants type</li>
@@ -21,7 +21,7 @@ function Navbar() {
         style={{ fontFamily: 'Indie Flower',fontSize: "24px"}}>Contact</li>
      </ul>
 
-     <div className='flex items-center gap-8'>
+     <div className='flex items-center gap-4 sm:gap-6 md:gap-8'>
         <Search size={22} className='text-white'/>
         <ShoppingCart size={22} className='text-white'/>
         <Menu size={22} className='text-white'/>

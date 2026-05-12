@@ -8,12 +8,12 @@ import Agaveplant from "../assets/Agaveplant.png";
 
 function TopSelling() {
   return (
-    <div className="px-14 py-16">
-      <h1 className="text-white text-3xl text-center font-semibold mb-15">
+    <div className="px-4 sm:px-8 lg:px-14 py-10 lg:py-16">
+      <h1 className="text-white text-3xl text-center font-semibold mb-10 lg:mb-14">
         Our Top Selling Plants
       </h1>
 
-      <div className="grid grid-cols-3 gap-15 w-fit mx-auto">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-16 max-w-6xl w-full mx-auto px-18">
         <div
           className="border-2 border-white/10  p-8 flex flex-col gap-4 rounded-[40px]" 
          style={{
@@ -34,7 +34,9 @@ function TopSelling() {
           </div>
           <div className="flex flex-col text-white gap-2">
             <p className="text-1xl">Aglaonema plant</p>
-            <p className="text-xs">
+            <p className="text-xs" style={{
+                width: "110%"
+            }}>
               The Aglaonema plant, commonly known as Chinese Evergreen known for
               its attractive foliage and ease of care
             </p>
